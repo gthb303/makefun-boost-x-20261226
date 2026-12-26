@@ -27,3 +27,5 @@ copyFileSync(inputFile, outputFile);
 console.log(`delivered ${posts.length} entered post(s) to ${outputFile}`);
 console.log('boxing day edition: four hourly quote posts');
 console.log('round 9 claimed, round 10 starts fresh');
+
+console.log('codes rotate, rechecked before posting');
